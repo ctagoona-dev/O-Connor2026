@@ -9,8 +9,8 @@
 <meta property="og:title" content="Happy Holidays, Robin &amp; Noah">
 <meta property="og:description" content="Tap to open your card.">
 <meta property="og:type" content="website">
-<!-- Replace YOUR-DOMAIN with the address where you host this, so link previews show the image -->
-<meta property="og:image" content="https://YOUR-DOMAIN/preview.png">
+<meta property="og:url" content="https://greeting.tagoona.ca/oc2026/">
+<meta property="og:image" content="https://greeting.tagoona.ca/oc2026/preview.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1a33">
@@ -34,13 +34,16 @@ main{position:fixed;inset:0;display:grid;place-items:center}
 .open .card{transform:translateX(0)}
 .page{position:absolute;top:0;width:528px;height:816px;background:var(--paper);color:var(--ink);overflow:hidden}
 .inR{left:528px;box-shadow:0 30px 60px rgba(0,0,0,.45);background:linear-gradient(90deg,#e9e1d1 0,var(--paper) 40px)}
-.cover{position:absolute;left:528px;top:0;width:528px;height:816px;transform-origin:0 50%;transform-style:preserve-3d;transition:transform 1.5s cubic-bezier(.55,.05,.25,1) .1s;border:0;padding:0;background:none;cursor:pointer;font:inherit;color:inherit;text-align:center}
+.cover{-webkit-transform-style:preserve-3d;position:absolute;left:528px;top:0;width:528px;height:816px;transform-origin:0 50%;transform-style:preserve-3d;transition:transform 1.5s cubic-bezier(.55,.05,.25,1) .1s;border:0;padding:0;background:none;cursor:pointer;font:inherit;color:inherit;text-align:center}
 .open .cover{transform:rotateY(-180deg);cursor:default}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
-.front{background:var(--night);box-shadow:0 30px 60px rgba(0,0,0,.5)}
-.back{transform:rotateY(180deg)}
+.front{transform:translateZ(1px);background:var(--night);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.back{transform:rotateY(180deg) translateZ(1px);visibility:hidden}
+.mid .back{visibility:visible}.mid .front{visibility:hidden}
+.opener{position:absolute;left:528px;top:0;width:528px;height:816px;border:0;padding:0;background:transparent;cursor:pointer;z-index:2;transform:translateZ(5px)}
+.opener:focus-visible{outline:3px solid var(--gold);outline-offset:6px}
+.open .opener{display:none}
 .back .page{left:0;background:linear-gradient(270deg,#e9e1d1 0,var(--paper) 40px)}
-.cover:focus-visible{outline:3px solid var(--gold);outline-offset:6px}
 .art{position:absolute;inset:0;display:block}
 .title{position:absolute;left:40px;right:40px;top:248px;display:flex;flex-direction:column;align-items:center;gap:10px}
 .title p{margin:0;font-size:15px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#f2d38a}
@@ -75,7 +78,7 @@ body.reading main{opacity:0;transition:opacity .5s}
 <div class="fit" id="fit"><div class="scale" id="scale"><div class="card">
 <div id="pr"><div class="page inR"><svg class="deco" aria-hidden="true" viewBox="0 0 528 816"><polygon class="tw" style="--d:0.0s" points="470.0,53.0 471.7,57.6 476.7,57.8 472.8,60.9 474.1,65.7 470.0,62.9 465.9,65.7 467.2,60.9 463.3,57.8 468.3,57.6" fill="#d9a441"/><polygon class="tw" style="--d:0.7s" points="250.0,205.0 251.2,208.3 254.8,208.5 252.0,210.6 252.9,214.0 250.0,212.1 247.1,214.0 248.0,210.6 245.2,208.5 248.8,208.3" fill="#d9a441"/><polygon class="tw" style="--d:1.4s" points="24.0,394.0 25.5,398.0 29.7,398.1 26.4,400.8 27.5,404.9 24.0,402.5 20.5,404.9 21.6,400.8 18.3,398.1 22.5,398.0" fill="#d9a441"/><polygon class="tw" style="--d:2.1s" points="410.0,394.0 411.5,398.0 415.7,398.1 412.4,400.8 413.5,404.9 410.0,402.5 406.5,404.9 407.6,400.8 404.3,398.1 408.5,398.0" fill="#d9a441"/><polygon class="tw" style="--d:2.8s" points="130.0,633.0 131.7,637.6 136.7,637.8 132.8,640.9 134.1,645.7 130.0,642.9 125.9,645.7 127.2,640.9 123.3,637.8 128.3,637.6" fill="#d9a441"/><polygon class="tw" style="--d:3.5s" points="500.0,715.0 501.2,718.3 504.8,718.5 502.0,720.6 502.9,724.0 500.0,722.1 497.1,724.0 498.0,720.6 495.2,718.5 498.8,718.3" fill="#d9a441"/><g transform="translate(90,760)"><path d="M0,0 c-14,-10 -30,-8 -38,-18 c10,2 14,-8 24,-4 c-2,-10 8,-12 14,22z" fill="#2c6a50"/><path d="M6,0 c14,-12 30,-10 38,-22 c-10,2 -14,-8 -24,-4 c2,-10 -8,-12 -14,26z" fill="#245c45"/><circle cx="2" cy="-4" r="6" fill="#c0392b"/><circle cx="11" cy="-1" r="5.5" fill="#a8322d"/><circle cx="-6" cy="0" r="5" fill="#d0463a"/></g></svg>
 <figure class="g r" style="left:44px;top:72px;width:270px;--r:2deg;font-size:15px"><blockquote>Nat, Robin and Noah, I’m wishing you all a wonderful Christmas and all the best in 2027, filled with lots of love and happiness!</blockquote><figcaption>— Gregor Gilbert</figcaption></figure><figure class="g" style="left:262px;top:226px;width:226px;--r:-2deg;font-size:16px"><blockquote>To Robin and Noah, wishing you a magical Christmas full of fun, surprises and happy moments!</blockquote><figcaption>— Miyuki Matsushita</figcaption></figure><figure class="g r" style="left:40px;top:262px;width:200px;--r:1deg;font-size:15px"><blockquote>Hope you have a lovely fun-filled Christmas! All the best in the New Year.</blockquote><figcaption>— Agata Durkalec</figcaption></figure><figure class="g" style="left:64px;top:432px;width:300px;--r:-1deg;font-size:15px"><blockquote>Wishing you warmth, rest, good health and happy moments this holiday season, and all the best in the new year.</blockquote><figcaption>— Adam, Sheila &amp; Malaiya</figcaption></figure><figure class="g r" style="left:214px;top:586px;width:270px;--r:1.5deg;font-size:17px"><blockquote>Nat, Robin and Noah, wishing you a cozy, joy-filled Christmas and a bright year ahead.</blockquote><figcaption>— Carson &amp; Darlene</figcaption></figure><p class="yr">Holiday 2026</p></div></div>
-<button class="cover" id="cover" aria-label="Open the card">
+<div class="cover" id="cover">
 <div class="face front"><svg aria-hidden="true" width="528" height="816" viewBox="0 0 528 816" class="art">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a33"/><stop offset=".62" stop-color="#173e63"/><stop offset="1" stop-color="#2a6a8c"/></linearGradient>
@@ -113,7 +116,8 @@ body.reading main{opacity:0;transition:opacity .5s}
 <div class="face back" id="pl"><div class="page"><svg class="deco" aria-hidden="true" viewBox="0 0 528 816"><polygon class="tw" style="--d:0.7s" points="262.0,335.0 263.2,338.3 266.8,338.5 264.0,340.6 264.9,344.0 262.0,342.1 259.1,344.0 260.0,340.6 257.2,338.5 260.8,338.3" fill="#d9a441"/><polygon class="tw" style="--d:1.4s" points="470.0,293.0 471.7,297.6 476.7,297.8 472.8,300.9 474.1,305.7 470.0,302.9 465.9,305.7 467.2,300.9 463.3,297.8 468.3,297.6" fill="#d9a441"/><polygon class="tw" style="--d:2.1s" points="30.0,515.0 31.2,518.3 34.8,518.5 32.0,520.6 32.9,524.0 30.0,522.1 27.1,524.0 28.0,520.6 25.2,518.5 28.8,518.3" fill="#d9a441"/><polygon class="tw" style="--d:2.8s" points="470.0,514.0 471.5,518.0 475.7,518.1 472.4,520.8 473.5,524.9 470.0,522.5 466.5,524.9 467.6,520.8 464.3,518.1 468.5,518.0" fill="#d9a441"/><polygon class="tw" style="--d:3.5s" points="90.0,693.0 91.7,697.6 96.7,697.8 92.8,700.9 94.1,705.7 90.0,702.9 85.9,705.7 87.2,700.9 83.3,697.8 88.3,697.6" fill="#d9a441"/><g transform="translate(420,740)"><path d="M0,0 c-14,-10 -30,-8 -38,-18 c10,2 14,-8 24,-4 c-2,-10 8,-12 14,22z" fill="#2c6a50"/><path d="M6,0 c14,-12 30,-10 38,-22 c-10,2 -14,-8 -24,-4 c2,-10 -8,-12 -14,26z" fill="#245c45"/><circle cx="2" cy="-4" r="6" fill="#c0392b"/><circle cx="11" cy="-1" r="5.5" fill="#a8322d"/><circle cx="-6" cy="0" r="5" fill="#d0463a"/></g></svg>
 <header><svg aria-hidden="true" width="180" height="26" viewBox="0 0 200 30"><line x1="0" y1="15" x2="76" y2="15" stroke="#d9a441" stroke-width="1.2"/><line x1="124" y1="15" x2="200" y2="15" stroke="#d9a441" stroke-width="1.2"/><polygon points="100.0,3.0 103.0,10.9 111.4,11.3 104.8,16.6 107.1,24.7 100.0,20.0 92.9,24.7 95.2,16.6 88.6,11.3 97.0,10.9" fill="#d9a441"/><polygon points="84.0,15.5 85.1,18.5 88.3,18.6 85.8,20.6 86.6,23.6 84.0,21.9 81.4,23.6 82.2,20.6 79.7,18.6 82.9,18.5" fill="#d9a441"/><polygon points="116.0,15.5 117.1,18.5 120.3,18.6 117.8,20.6 118.6,23.6 116.0,21.9 113.4,23.6 114.2,20.6 111.7,18.6 114.9,18.5" fill="#d9a441"/></svg><p class="k">Warm wishes from</p><h2>all of us</h2></header>
 <figure class="g" style="left:34px;top:168px;width:250px;--r:-2deg;font-size:15px"><blockquote>A very Merry Christmas Nat, Noah and Robin! I hope the magic of this season surrounds you. Sending love and light throughout the holidays to you three.</blockquote><figcaption>— Kaitlin Breton-Honeyman</figcaption></figure><figure class="g up r" style="left:300px;top:156px;width:196px;--r:3deg;font-size:32px"><blockquote>Happy Holidays!</blockquote><figcaption>— Paul Palubeskie &amp; Jeannie Nayoumealuk</figcaption></figure><figure class="g r" style="left:280px;top:336px;width:214px;--r:1.5deg;font-size:18px"><blockquote>Wishing you much love and health this holiday season.</blockquote><figcaption>— Andy Moorhouse</figcaption></figure><figure class="g up" style="left:40px;top:372px;width:210px;--r:-1.5deg;font-size:22px"><blockquote>A very merry Christmas, Nat, Robin and Noah!</blockquote><figcaption>— Camille Fréchette</figcaption></figure><figure class="g up r" style="left:150px;top:556px;width:290px;--r:-2.5deg;font-size:22px"><blockquote>Happy Holidays to the O’Connor family!</blockquote><figcaption>— Laurie Beaupré</figcaption></figure></div></div>
-</button>
+</div>
+<button class="opener" id="opener" aria-label="Open the card"></button>
 </div></div></div>
 </main>
 <p class="hint" id="hint">Tap the card to open</p>
@@ -121,9 +125,10 @@ body.reading main{opacity:0;transition:opacity .5s}
 <div class="reader" id="reader" aria-hidden="true"></div>
 <script>
 {
-const fit=document.getElementById('fit'),sc=document.getElementById('scale'),cover=document.getElementById('cover'),closeB=document.getElementById('close'),reader=document.getElementById('reader'),main=document.querySelector('main');
+const fit=document.getElementById('fit'),sc=document.getElementById('scale'),opener=document.getElementById('opener'),closeB=document.getElementById('close'),reader=document.getElementById('reader'),main=document.querySelector('main');
 const narrow=()=>innerWidth<760&&innerWidth<innerHeight*1.1;
 let s=1;
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const size=()=>{
   const w=innerWidth-32,h=innerHeight-110;
   s=narrow()?Math.min(w/528,h/816):Math.min(w/1056,h/816,1.25);
@@ -135,21 +140,23 @@ const size=()=>{
 const L=document.querySelector('#pl .page'),R=document.querySelector('#pr .page');
 [L,R].forEach(p=>{const sl=document.createElement('div');sl.className='slot';const c=p.cloneNode(true);c.style.position='absolute';sl.appendChild(c);reader.appendChild(sl)});
 size();addEventListener('resize',size);
-let t;
+let t,f;
 const open=()=>{
   if(main.classList.contains('open'))return;
-  main.classList.add('open');document.body.classList.add('isopen');cover.setAttribute('aria-label','Card is open');
-  if(narrow())t=setTimeout(()=>{document.body.classList.add('reading');reader.setAttribute('aria-hidden','false');reader.scrollTop=0},1500);
+  clearTimeout(f);main.classList.add('open');document.body.classList.add('isopen');
+  f=setTimeout(()=>main.classList.add('mid'),still?0:800);
+  if(narrow())t=setTimeout(()=>{document.body.classList.add('reading');reader.setAttribute('aria-hidden','false');reader.scrollTop=0},still?0:1500);
   closeB.focus({preventScroll:true});
 };
 const shut=()=>{
-  clearTimeout(t);document.body.classList.remove('reading','isopen');reader.setAttribute('aria-hidden','true');
-  main.classList.remove('open');cover.setAttribute('aria-label','Open the card');cover.focus({preventScroll:true});
+  if(!main.classList.contains('open'))return;
+  clearTimeout(t);clearTimeout(f);document.body.classList.remove('reading','isopen');reader.setAttribute('aria-hidden','true');
+  main.classList.remove('open');f=setTimeout(()=>main.classList.remove('mid'),still?0:750);
+  opener.focus({preventScroll:true});
 };
-cover.addEventListener('click',open);closeB.addEventListener('click',shut);
+opener.addEventListener('click',open);closeB.addEventListener('click',shut);
 addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
 const cv=document.getElementById('snow'),cx=cv.getContext('2d');
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let fl=[];
 const rs=()=>{const d=devicePixelRatio||1;cv.width=innerWidth*d;cv.height=innerHeight*d;cx.setTransform(d,0,0,d,0,0);fl=Array.from({length:Math.round(innerWidth*innerHeight/9000)},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2.2+.6,v:Math.random()*.6+.3,w:Math.random()*6.28}))};
 rs();addEventListener('resize',rs);
